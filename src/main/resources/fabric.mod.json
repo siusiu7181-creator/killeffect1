@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "killeffectsbygom",
+  "version": "1.4.0+26.4.1",
+  "name": "killeffect",
+  "description": "Client-side kill effects, configurable death animations, and a preview using your own skin.",
+  "authors": [
+    "성요한"
+  ],
+  "license": "MIT",
+  "icon": "assets/killeffectsbygom/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gom.killeffects.client.KillEffectsClient"
+    ]
+  },
+  "mixins": [
+    "killeffect.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

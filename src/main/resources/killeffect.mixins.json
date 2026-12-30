@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.gom.killeffects.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LivingEntityDeathMixin",
+    "LivingEntityHealthAccessor",
+    "EntityStatusPacketAccessor",
+    "WorldPlaySoundMixin",
+    "EntityRenderDispatcherMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "MinecraftClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
