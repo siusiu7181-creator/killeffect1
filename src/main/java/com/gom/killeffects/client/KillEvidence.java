@@ -35,7 +35,7 @@ public final class KillEvidence<K> {
         if (entry != null && !entry.emitted) {
             boolean ourDamage;
             boolean dead = KillEvidence.fresh(entry.death, now);
-            boolean bl = entry.localDamage >= 0L && entry.localDamage <= now && entry.death >= 0L && (entry.localDamage <= entry.death ? entry.death - entry.localDamage <= 5000L : entry.localDamage - entry.death <= 3000L) ? true : (ourDamage = false);
+                        ourDamage = entry.localDamage >= 0L && entry.localDamage <= now && entry.death >= 0L && (entry.localDamage <= entry.death ? entry.death - entry.localDamage <= 5000L : entry.localDamage - entry.death <= 3000L);
             if (chatConfirmed || dead && ourDamage) {
                 entry.emitted = true;
                 return chunkLoaded;
