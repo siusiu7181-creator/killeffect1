@@ -15,7 +15,6 @@ public class DeathMessageDetector {
     private final Map<String, Long> confirmedVictimNames = new ConcurrentHashMap<String, Long>();
 
     public String onChatMessage(Component message) {
-        TranslatableContents translated;
         Minecraft client = Minecraft.getInstance();
         if (client.player == null) {
             return null;
